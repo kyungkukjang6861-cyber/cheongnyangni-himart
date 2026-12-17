@@ -417,29 +417,26 @@
     background: #f8fafc;
     display: block;
   }
-  /* 3대 행사 카드: 사진 영역 높이를 같게 (4:5) */
+  /* 3대 행사 카드: 모바일에서는 사진 원래 비율, 넓은 화면에서는 사진 영역 높이를 같게(4:5) */
   .event-card .event-media {
     position: relative;
-    aspect-ratio: 4 / 5;
     background: #f8fafc;
     overflow: hidden;
   }
-  .event-card .event-media > img {
+  .event-card .event-media > img,
+  .event-card .event-media video {
     width: 100%;
-    height: 100%;
-    object-fit: cover;
+    height: auto;
     display: block;
   }
   /* 성동자이 카드: 지인 페이지 영상 그대로 — 배송 트럭 문이 열리고 새집 거실로 이어지는 장면이 반복 재생 */
   .event-card .event-media.has-video {
     background: radial-gradient(120% 80% at 50% 42%, #2a2214 0%, #141a26 58%, #0b1024 100%);
   }
-  .event-card .event-media.has-video video {
-    position: relative;
-    width: 100%;
-    height: 100%;
-    object-fit: contain;
-    display: block;
+  @media (min-width: 800px) {
+    .event-card .event-media { aspect-ratio: 4 / 5; }
+    .event-card .event-media > img { height: 100%; object-fit: cover; }
+    .event-card .event-media.has-video video { height: 100%; object-fit: contain; }
   }
   .event-body {
     padding: 18px;
