@@ -432,17 +432,7 @@
   }
   /* 성동자이 카드: 지인 페이지 영상 그대로 — 배송 트럭 문이 열리고 새집 거실로 이어지는 장면이 반복 재생 */
   .event-card .event-media.has-video {
-    background: #1b2436;
-  }
-  .event-card .event-media.has-video .em-bg {
-    position: absolute;
-    top: -8%;
-    left: -8%;
-    width: 116%;
-    height: 116%;
-    object-fit: cover;
-    filter: blur(18px) saturate(1.08) brightness(0.92);
-    opacity: 0.75;
+    background: radial-gradient(120% 80% at 50% 42%, #2a2214 0%, #141a26 58%, #0b1024 100%);
   }
   .event-card .event-media.has-video video {
     position: relative;
@@ -946,7 +936,6 @@
 
       <article class="event-card">
         <div class="event-media has-video">
-          <img class="em-bg" src="media/ipju-truck.webp" alt="" aria-hidden="true" loading="lazy" decoding="async">
           <video src="media/ipju-truck.mp4" poster="media/ipju-truck.webp" autoplay muted loop playsinline preload="metadata" data-autoplay aria-label="롯데하이마트 배송 트럭의 문이 열리고 냉장고·세탁건조기·TV·로봇청소기가 새집 거실로 이어지는 입주가전 영상"></video>
         </div>
         <div class="event-body">
