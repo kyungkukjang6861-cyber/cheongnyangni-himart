@@ -1,0 +1,914 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>미리아카데미 | 개강 전 미리 준비하는 노트북·태블릿 | 롯데하이마트 청량리롯데마트점</title>
+<meta name="description" content="개강 전 미리 준비하는 노트북·태블릿 미리아카데미. 경희대·외대·시립대·고대 인근 롯데하이마트 청량리롯데마트점에서 아카데미 특별 혜택·제휴카드 혜택·학생 추가 혜택을 간편 상담으로 확인하세요. 02-968-3200">
+<meta name="theme-color" content="#0f1e3d">
+<meta property="og:type" content="website">
+<meta property="og:title" content="개강 전 미리 준비하는 노트북·태블릿 미리아카데미">
+<meta property="og:description" content="경희대·외대·시립대·고대 인근, 롯데하이마트 청량리롯데마트점. 간편 상담 신청으로 혜택을 확인하세요. 02-968-3200">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:image" content="https://kyungkukjang6861-cyber.github.io/cheongnyangni-himart/miri-academy/poster.jpg">
+<meta property="og:image:width" content="1080">
+<meta property="og:image:height" content="1350">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://cdn.jsdelivr.net">
+<link href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard/dist/web/static/pretendard.css" rel="stylesheet">
+<style>
+  :root {
+    --red: #d9232e;
+    --red-deep: #b3181f;
+    --navy: #0f1e3d;
+    --navy-2: #1a2f57;
+    --yellow: #fee500;
+    --ink: #17181a;
+    --muted: #6b7079;
+    --chip: #f3f4f6;
+    --chip-line: #e4e6ea;
+    --line: #eceef1;
+    --bg: #f2f3f5;
+    --card: #ffffff;
+  }
+
+  * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+
+  html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth; }
+
+  body {
+    margin: 0;
+    font-family: 'Pretendard', -apple-system, BlinkMacSystemFont, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif;
+    color: var(--ink);
+    background: var(--bg);
+    min-height: 100dvh;
+    line-height: 1.5;
+    word-break: keep-all;
+  }
+
+  .wrap {
+    max-width: 520px;
+    margin: 0 auto;
+    padding: 0 16px calc(104px + env(safe-area-inset-bottom));
+  }
+
+  /* 상단 매장 표기 */
+  .site-head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    padding: 14px 2px 0;
+  }
+  .site-head .store {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: -0.02em;
+    color: var(--navy);
+  }
+  .site-head .store .lot {
+    display: inline-grid;
+    place-items: center;
+    width: 17px; height: 17px;
+    border-radius: 5px;
+    background: var(--red);
+    color: #fff;
+    font-size: 10px;
+    font-weight: 900;
+    line-height: 1;
+  }
+  .site-head .tag {
+    padding: 4px 10px;
+    border-radius: 999px;
+    background: var(--yellow);
+    color: var(--ink);
+    font-size: 11px;
+    font-weight: 900;
+    letter-spacing: -0.01em;
+    white-space: nowrap;
+  }
+
+  /* 히어로 */
+  .hero {
+    margin-top: 12px;
+    padding: 24px 18px 18px;
+    background: #fff;
+    border-radius: 24px;
+    box-shadow: 0 14px 34px -22px rgba(15,30,61,0.35);
+    overflow: hidden;
+  }
+  .hero .eyebrow {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    margin: 0 0 8px;
+    font-size: 15px;
+    font-weight: 800;
+    letter-spacing: -0.02em;
+    color: var(--red);
+  }
+  .hero .eyebrow::before {
+    content: "";
+    width: 14px; height: 14px;
+    border-radius: 4px;
+    background: var(--red);
+    flex: 0 0 auto;
+  }
+  .hero h1 {
+    margin: 0;
+    font-weight: 900;
+    letter-spacing: -0.045em;
+    line-height: 1.12;
+  }
+  .hero h1 .line1 {
+    display: block;
+    font-size: 33px;
+    color: var(--navy);
+  }
+  .hero h1 .line2 {
+    display: block;
+    margin-top: 4px;
+    font-size: 50px;
+    letter-spacing: -0.05em;
+  }
+  .hero h1 .miri {
+    position: relative;
+    display: inline-block;
+    z-index: 0;
+    padding: 0 4px;
+    color: var(--red);
+  }
+  .hero h1 .miri::after {
+    content: "";
+    position: absolute;
+    left: 0; right: 0;
+    bottom: 5px;
+    height: 40%;
+    background: var(--yellow);
+    border-radius: 4px;
+    z-index: -1;
+  }
+  .hero .sub {
+    margin: 14px 0 0;
+    font-size: 14px;
+    font-weight: 700;
+    line-height: 1.5;
+    letter-spacing: -0.025em;
+    color: #3a3f4a;
+  }
+  .hero .sub b { color: var(--navy); font-weight: 800; }
+  .hero-photo {
+    display: block;
+    width: calc(100% + 36px);
+    margin: 18px -18px 0;
+    aspect-ratio: 1080 / 486;
+    object-fit: cover;
+  }
+
+  /* 섹션 제목 */
+  .sec-head {
+    display: flex;
+    align-items: baseline;
+    gap: 8px;
+    margin: 26px 2px 10px;
+  }
+  .sec-head h2 {
+    margin: 0;
+    font-size: 19px;
+    font-weight: 900;
+    letter-spacing: -0.035em;
+    color: var(--navy);
+  }
+  .sec-head span {
+    font-size: 12px;
+    font-weight: 700;
+    color: var(--muted);
+    letter-spacing: -0.01em;
+  }
+
+  /* 혜택 3카드 */
+  .benefits {
+    display: grid;
+    gap: 9px;
+  }
+  .benefit {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    padding: 15px 16px;
+    background: var(--card);
+    border-radius: 18px;
+    border: 1px solid var(--line);
+    box-shadow: 0 8px 20px -18px rgba(15,30,61,0.4);
+  }
+  .benefit .b-ico {
+    flex: 0 0 auto;
+    width: 34px; height: 34px;
+    border-radius: 50%;
+    display: grid;
+    place-items: center;
+    background: var(--red);
+    color: #fff;
+    font-size: 15px;
+    font-weight: 900;
+  }
+  .benefit h3 {
+    margin: 0 0 2px;
+    font-size: 16px;
+    font-weight: 900;
+    letter-spacing: -0.03em;
+    color: var(--navy);
+  }
+  .benefit p {
+    margin: 0;
+    font-size: 12.8px;
+    font-weight: 600;
+    line-height: 1.5;
+    letter-spacing: -0.02em;
+    color: #555a63;
+  }
+
+  /* 매장 안내 */
+  .store-card {
+    margin-top: 8px;
+    padding: 22px 18px 20px;
+    border-radius: 22px;
+    background: var(--navy);
+    background-image: linear-gradient(160deg, #16294f 0%, var(--navy) 62%, #0a1630 100%);
+    color: #fff;
+    box-shadow: 0 18px 36px -22px rgba(15,30,61,0.9);
+  }
+  .store-card .eyebrow {
+    margin: 0 0 6px;
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 0.14em;
+    color: var(--yellow);
+  }
+  .store-card h2 {
+    margin: 0;
+    font-size: 21px;
+    font-weight: 900;
+    line-height: 1.35;
+    letter-spacing: -0.035em;
+  }
+  .store-card h2 em {
+    font-style: normal;
+    color: var(--yellow);
+  }
+  .store-list {
+    list-style: none;
+    margin: 14px 0 0;
+    padding: 0;
+    display: grid;
+    gap: 7px;
+  }
+  .store-list li {
+    display: flex;
+    align-items: flex-start;
+    gap: 8px;
+    font-size: 13.5px;
+    font-weight: 600;
+    line-height: 1.45;
+    letter-spacing: -0.02em;
+    color: rgba(255,255,255,0.9);
+  }
+  .store-list li::before {
+    content: "✓";
+    flex: 0 0 auto;
+    color: var(--yellow);
+    font-weight: 900;
+  }
+  .store-info {
+    margin-top: 16px;
+    padding: 13px 14px;
+    border-radius: 14px;
+    background: rgba(255,255,255,0.07);
+    border: 1px solid rgba(255,255,255,0.09);
+    font-size: 12.5px;
+    font-weight: 600;
+    line-height: 1.6;
+    letter-spacing: -0.02em;
+    color: rgba(255,255,255,0.88);
+  }
+  .store-info b { color: #fff; font-weight: 800; }
+  .store-info .addr { font-size: 13px; }
+  .store-actions {
+    display: grid;
+    gap: 8px;
+    margin-top: 14px;
+  }
+  .btn-tel-big {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    padding: 16px 14px;
+    border-radius: 13px;
+    background: var(--yellow);
+    color: #191919;
+    font-size: 17px;
+    font-weight: 900;
+    letter-spacing: -0.02em;
+    text-decoration: none;
+    box-shadow: 0 10px 20px -12px rgba(254,229,0,0.7);
+    transition: transform .12s ease;
+  }
+  .btn-tel-big:active { transform: translateY(1px); }
+  .btn-tel-big small { font-size: 12px; font-weight: 800; opacity: .72; }
+  .btn-kakao-line {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 7px;
+    padding: 13px 14px;
+    border-radius: 13px;
+    border: 1px solid rgba(255,255,255,0.22);
+    color: #fff;
+    font-size: 14.5px;
+    font-weight: 800;
+    letter-spacing: -0.02em;
+    text-decoration: none;
+  }
+
+  /* 신청 카드 */
+  .card {
+    background: var(--card);
+    border-radius: 22px;
+    padding: 22px 18px 22px;
+    box-shadow: 0 18px 40px -22px rgba(15,30,61,0.45), 0 2px 0 rgba(255,255,255,0.04) inset;
+    border: 1px solid var(--line);
+  }
+  .card-head {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 10px;
+  }
+  .card-head h2 {
+    margin: 0;
+    font-size: 20px;
+    font-weight: 900;
+    letter-spacing: -0.035em;
+    color: var(--navy);
+  }
+  .card-head .qcount {
+    font-size: 12px;
+    font-weight: 800;
+    color: var(--red);
+    white-space: nowrap;
+  }
+  .card-lead {
+    margin: 6px 0 18px;
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--muted);
+    letter-spacing: -0.02em;
+  }
+
+  .q { margin-bottom: 18px; }
+  .qlabel {
+    margin: 0 0 9px;
+    display: flex;
+    align-items: baseline;
+    gap: 7px;
+    font-size: 15px;
+    font-weight: 800;
+    letter-spacing: -0.025em;
+    color: var(--ink);
+  }
+  .qlabel b { color: var(--red); font-weight: 900; font-size: 16px; }
+  .qlabel small { font-size: 12px; font-weight: 600; color: var(--muted); letter-spacing: -0.01em; }
+
+  .chips {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+  .chip {
+    appearance: none;
+    border: 1px solid var(--chip-line);
+    background: var(--chip);
+    color: #34363a;
+    font-family: inherit;
+    font-size: 14.5px;
+    font-weight: 700;
+    letter-spacing: -0.02em;
+    padding: 11px 15px;
+    border-radius: 999px;
+    transition: transform .12s ease, background .18s ease, color .18s ease, border-color .18s ease;
+  }
+  .chip:active { transform: scale(0.96); }
+  .chip.is-on {
+    background: var(--navy);
+    border-color: var(--navy);
+    color: var(--yellow);
+    font-weight: 800;
+  }
+  .chip.pop { animation: pop .28s ease; }
+  @keyframes pop {
+    0% { transform: scale(1); }
+    45% { transform: scale(1.06); }
+    100% { transform: scale(1); }
+  }
+
+  .divider {
+    height: 1px;
+    background: var(--line);
+    margin: 18px 0 16px;
+  }
+  .field-wrap { margin-bottom: 12px; }
+  .field-label {
+    display: block;
+    margin: 0 0 6px 2px;
+    font-size: 12.5px;
+    font-weight: 800;
+    color: #43464b;
+    letter-spacing: -0.02em;
+  }
+  .field-label i { font-style: normal; color: var(--red); font-weight: 900; }
+  .field-label em { font-style: normal; color: #a3a6ac; font-weight: 600; }
+  .field {
+    width: 100%;
+    appearance: none;
+    border: 1.5px solid var(--chip-line);
+    background: #fafafb;
+    border-radius: 12px;
+    padding: 13px 14px;
+    font-family: inherit;
+    font-size: 16px;
+    font-weight: 600;
+    color: var(--ink);
+    letter-spacing: -0.01em;
+    transition: border-color .16s ease, background .16s ease;
+  }
+  textarea.field {
+    min-height: 78px;
+    resize: vertical;
+    line-height: 1.5;
+  }
+  .field::placeholder { color: #b3b6bc; font-weight: 500; font-size: 14.5px; }
+  .field:focus {
+    outline: none;
+    border-color: var(--red);
+    background: #fff;
+  }
+  .field.is-bad { border-color: var(--red); background: #fff5f6; }
+  .err {
+    display: none;
+    margin: 6px 2px 0;
+    font-size: 12px;
+    font-weight: 700;
+    color: var(--red);
+  }
+  .err.show { display: block; }
+  .chips.is-bad .chip { border-color: #f2b3b8; }
+
+  .cta {
+    width: 100%;
+    margin-top: 18px;
+    appearance: none;
+    border: 0;
+    border-radius: 13px;
+    padding: 17px 16px;
+    font-family: inherit;
+    font-size: 17.5px;
+    font-weight: 900;
+    letter-spacing: -0.02em;
+    color: #fff;
+    background: linear-gradient(180deg, #ef2a36 0%, var(--red) 45%, var(--red-deep) 100%);
+    box-shadow: 0 10px 20px -10px rgba(217,35,46,0.85);
+    transition: transform .12s ease, opacity .2s ease;
+  }
+  .cta:active { transform: translateY(1px); }
+  .cta[disabled] { opacity: .62; }
+  .cta-note {
+    margin: 10px 0 0;
+    text-align: center;
+    font-size: 11.5px;
+    font-weight: 600;
+    color: #9b9ea4;
+    letter-spacing: -0.01em;
+  }
+
+  /* 완료 화면 */
+  .done-card { text-align: center; padding: 30px 20px 24px; }
+  .done-mark {
+    width: 60px; height: 60px;
+    margin: 0 auto 16px;
+    border-radius: 50%;
+    background: #fff6d6;
+    display: grid;
+    place-items: center;
+    font-size: 27px;
+    line-height: 1;
+  }
+  .done-card h2 {
+    margin: 0 0 10px;
+    font-size: 21px;
+    font-weight: 900;
+    letter-spacing: -0.035em;
+    line-height: 1.4;
+    color: var(--navy);
+  }
+  .done-card p {
+    margin: 0 auto;
+    max-width: 340px;
+    font-size: 13.5px;
+    font-weight: 600;
+    line-height: 1.62;
+    color: #5a5d63;
+    letter-spacing: -0.02em;
+  }
+  .done-card .sum {
+    margin: 16px auto 0;
+    max-width: 380px;
+    padding: 13px 14px;
+    border-radius: 12px;
+    background: #f7f8f9;
+    text-align: left;
+    font-size: 12.5px;
+    font-weight: 700;
+    line-height: 1.7;
+    color: #41444a;
+    letter-spacing: -0.02em;
+  }
+  .done-card .sum span { color: var(--red); font-weight: 900; }
+  .done-actions {
+    display: grid;
+    gap: 8px;
+    margin-top: 18px;
+  }
+  .btn-line {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 7px;
+    padding: 14px 16px;
+    border-radius: 12px;
+    font-size: 15px;
+    font-weight: 800;
+    letter-spacing: -0.02em;
+    text-decoration: none;
+  }
+  .btn-tel { background: var(--navy); color: #fff; }
+
+  /* 고지 · 푸터 */
+  .notice {
+    margin: 18px 4px 0;
+    font-size: 12px;
+    font-weight: 700;
+    line-height: 1.6;
+    color: #6b7079;
+    letter-spacing: -0.01em;
+    text-align: center;
+  }
+  footer {
+    margin: 14px 2px 0;
+    padding-top: 14px;
+    border-top: 1px solid #e2e4e8;
+    font-size: 11px;
+    line-height: 1.7;
+    color: #8d9199;
+    letter-spacing: -0.01em;
+    text-align: center;
+  }
+  footer strong { color: #4a4e57; font-weight: 800; }
+
+  /* 하단 고정 바 */
+  .bottom-bar {
+    position: fixed;
+    left: 0; right: 0; bottom: 0;
+    z-index: 20;
+    padding: 10px 16px calc(10px + env(safe-area-inset-bottom));
+    background: rgba(255,255,255,0.94);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    border-top: 1px solid rgba(15,30,61,0.08);
+  }
+  .bottom-inner {
+    max-width: 488px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 8px;
+  }
+  .bottom-inner.single { grid-template-columns: 1fr; }
+  .bar-btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    padding: 14px 10px;
+    border-radius: 12px;
+    font-size: 15px;
+    font-weight: 900;
+    letter-spacing: -0.02em;
+    text-decoration: none;
+    white-space: nowrap;
+  }
+  .bar-btn.apply { background: var(--red); color: #fff; }
+  .bar-btn.call { background: var(--navy); color: var(--yellow); }
+  .bar-btn[hidden] { display: none; }
+
+  @media (min-width: 480px) {
+    .hero { padding: 28px 22px 20px; }
+    .hero h1 .line1 { font-size: 36px; }
+    .hero h1 .line2 { font-size: 56px; }
+    .hero-photo { width: calc(100% + 44px); margin: 20px -22px 0; }
+    .card { padding: 26px 22px; border-radius: 24px; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header class="site-head">
+    <span class="store"><span class="lot">L</span>롯데하이마트 청량리롯데마트점</span>
+    <span class="tag">신학기 특집</span>
+  </header>
+
+  <!-- 히어로 -->
+  <section class="hero">
+    <p class="eyebrow">개강 전, 미리 준비하는</p>
+    <h1>
+      <span class="line1">노트북·태블릿</span>
+      <span class="line2"><span class="miri">미리아카데미</span></span>
+    </h1>
+    <p class="sub"><b>경희대·외대·시립대·고대 인근,</b><br>롯데하이마트 청량리롯데마트점</p>
+    <img class="hero-photo" src="hero.jpg" alt="노트북과 태블릿을 놓은 책상" width="1080" height="486" loading="eager">
+  </section>
+
+  <!-- 혜택 3카드 -->
+  <div class="sec-head">
+    <h2>미리아카데미 혜택</h2>
+    <span>매장에서 확인하세요</span>
+  </div>
+  <section class="benefits">
+    <div class="benefit">
+      <span class="b-ico">✓</span>
+      <div>
+        <h3>아카데미 특별 혜택</h3>
+        <p>개강 준비 노트북·태블릿에 적용되는 아카데미 특별 혜택을 매장에서 안내해 드립니다.</p>
+      </div>
+    </div>
+    <div class="benefit">
+      <span class="b-ico">✓</span>
+      <div>
+        <h3>제휴카드 혜택</h3>
+        <p>제휴카드로 결제하시면 함께 받을 수 있는 카드 혜택을 확인해 드립니다.</p>
+      </div>
+    </div>
+    <div class="benefit">
+      <span class="b-ico">✓</span>
+      <div>
+        <h3>학생 추가 혜택</h3>
+        <p>학생 고객이라면 추가로 챙길 수 있는 혜택을 함께 확인해 보세요.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 매장 안내 -->
+  <div class="sec-head">
+    <h2>매장 안내</h2>
+    <span>직접 체험 · 비교 · 당일 상담</span>
+  </div>
+  <section class="store-card">
+    <p class="eyebrow">STORE GUIDE</p>
+    <h2>매장에서 직접 체험·비교하고<br><em>당일 상담</em> 받으세요</h2>
+    <ul class="store-list">
+      <li>노트북·태블릿을 직접 켜 보고 화면·무게·키감을 비교</li>
+      <li>원하는 용도와 예산에 맞춰 담당자가 당일 상담</li>
+      <li>매장 방문이 어려우면 전화로 먼저 상담 가능</li>
+    </ul>
+    <div class="store-info">
+      <b>롯데하이마트 청량리롯데마트점</b><br>
+      <span class="addr">서울 동대문구 왕산로 214 전농동 롯데마트 6층</span><br>
+      영업시간 10:30~21:00 (둘째·넷째 수요일 휴무)
+    </div>
+    <div class="store-actions">
+      <a class="btn-tel-big" href="tel:02-968-3200">☎ 전화 바로걸기 <small>02-968-3200</small></a>
+      <a class="btn-kakao-line" href="https://pf.kakao.com/_ZmuCxl/chat" target="_blank" rel="noopener">카카오톡으로 문의하기</a>
+    </div>
+  </section>
+
+  <!-- 간편 상담 신청 -->
+  <div class="sec-head" id="apply">
+    <h2>간편 상담 신청</h2>
+    <span>관심 품목만 고르면 끝</span>
+  </div>
+
+  <main class="card" id="formCard">
+    <div class="card-head">
+      <h2>미리아카데미 상담 신청</h2>
+      <span class="qcount">간편 접수</span>
+    </div>
+    <p class="card-lead">관심 품목을 선택하고 연락처를 남겨 주시면 담당자가 확인 후 연락드립니다.</p>
+
+    <div class="q">
+      <p class="qlabel"><b>1</b> 관심 품목 <small>하나만 선택</small></p>
+      <div class="chips" data-group="item" id="itemChips">
+        <button type="button" class="chip" data-value="노트북" aria-pressed="false">노트북</button>
+        <button type="button" class="chip" data-value="태블릿" aria-pressed="false">태블릿</button>
+        <button type="button" class="chip" data-value="노트북+태블릿" aria-pressed="false">노트북+태블릿</button>
+        <button type="button" class="chip" data-value="아직 고민 중" aria-pressed="false">아직 고민 중</button>
+      </div>
+      <p class="err" id="errItem">관심 품목을 선택해 주세요.</p>
+    </div>
+
+    <div class="divider"></div>
+
+    <div class="field-wrap">
+      <label class="field-label" for="fName">이름 <i>*</i></label>
+      <input id="fName" class="field" type="text" autocomplete="name" placeholder="예) 홍길동" maxlength="20">
+      <p class="err" id="errName">이름을 입력해 주세요.</p>
+    </div>
+
+    <div class="field-wrap">
+      <label class="field-label" for="fPhone">휴대폰 번호 <i>*</i></label>
+      <input id="fPhone" class="field" type="tel" inputmode="numeric" autocomplete="tel" placeholder="010-0000-0000" maxlength="13">
+      <p class="err" id="errPhone">휴대폰 번호를 정확히 입력해 주세요.</p>
+    </div>
+
+    <div class="field-wrap" style="margin-bottom:0">
+      <label class="field-label" for="fMemo">남기실 말씀 <em>(선택)</em></label>
+      <textarea id="fMemo" class="field" placeholder="예) 사용 용도·학교·원하는 브랜드" maxlength="200"></textarea>
+    </div>
+
+    <p class="err" id="errAll" style="margin-top:10px">입력하지 못한 항목이 있습니다. 다시 확인해 주세요.</p>
+
+    <button type="button" class="cta" id="submitBtn">상담 신청하기</button>
+    <p class="cta-note">상담 목적 외에는 사용하지 않습니다</p>
+  </main>
+
+  <!-- 완료 카드 -->
+  <main class="card done-card" id="doneCard" hidden>
+    <div class="done-mark">✅</div>
+    <h2>상담 신청이<br>완료되었습니다!</h2>
+    <p>청량리롯데마트점 담당자가 확인 후 연락드릴게요.</p>
+    <div class="sum" id="doneSum"></div>
+    <div class="done-actions">
+      <a class="btn-line btn-tel" href="tel:02-968-3200">매장 전화 02-968-3200</a>
+    </div>
+  </main>
+
+  <p class="notice">* 혜택은 모델·제휴카드·결제 조건에 따라 달라질 수 있습니다.</p>
+
+  <footer>
+    <strong>롯데하이마트 청량리롯데마트점</strong><br>
+    서울 동대문구 왕산로 214 (전농동), 롯데마트 6층<br>
+    ☎ 02-968-3200 · 영업시간 10:30~21:00 (둘째·넷째 수요일 휴무)
+  </footer>
+</div>
+
+<!-- 하단 고정 바 -->
+<div class="bottom-bar">
+  <div class="bottom-inner" id="bottomInner">
+    <a class="bar-btn apply" href="#apply" id="barApply">상담 신청</a>
+    <a class="bar-btn call" href="tel:02-968-3200">☎ 02-968-3200</a>
+  </div>
+</div>
+
+<script>
+(function () {
+  var APPS_SCRIPT_URL = "https://script.google.com/macros/s/AKfycbxuhOju66qlg1Oi8g1j6OG2Vwb941z7HXRZMYLM9Poxsb23GP7cvpG0Vi9b_3Gm4jC9/exec";
+
+  var state = { item: "" };
+
+  var fName = document.getElementById("fName");
+  var fPhone = document.getElementById("fPhone");
+  var fMemo = document.getElementById("fMemo");
+  var submitBtn = document.getElementById("submitBtn");
+  var formCard = document.getElementById("formCard");
+  var doneCard = document.getElementById("doneCard");
+  var doneSum = document.getElementById("doneSum");
+  var itemChips = document.getElementById("itemChips");
+  var errItem = document.getElementById("errItem");
+  var errAll = document.getElementById("errAll");
+  var bottomInner = document.getElementById("bottomInner");
+  var barApply = document.getElementById("barApply");
+
+  function chipOn(btn, on) {
+    btn.classList.toggle("is-on", on);
+    btn.setAttribute("aria-pressed", on ? "true" : "false");
+    if (on) {
+      btn.classList.remove("pop");
+      void btn.offsetWidth;
+      btn.classList.add("pop");
+    }
+  }
+
+  itemChips.querySelectorAll(".chip").forEach(function (btn) {
+    btn.addEventListener("click", function () {
+      var value = btn.getAttribute("data-value");
+      var already = state.item === value;
+      state.item = already ? "" : value;
+      itemChips.querySelectorAll(".chip").forEach(function (b) {
+        chipOn(b, !already && b === btn);
+      });
+      itemChips.classList.remove("is-bad");
+      errItem.classList.remove("show");
+    });
+  });
+
+  function formatPhone(v) {
+    var d = v.replace(/\D/g, "").slice(0, 11);
+    if (d.length < 4) return d;
+    if (d.length < 7) return d.slice(0, 3) + "-" + d.slice(3);
+    if (d.length < 11) return d.slice(0, 3) + "-" + d.slice(3, 6) + "-" + d.slice(6);
+    return d.slice(0, 3) + "-" + d.slice(3, 7) + "-" + d.slice(7);
+  }
+
+  fPhone.addEventListener("input", function () {
+    var atEnd = this.selectionStart === this.value.length;
+    this.value = formatPhone(this.value);
+    if (atEnd) {
+      try { this.setSelectionRange(this.value.length, this.value.length); } catch (e) {}
+    }
+    this.classList.remove("is-bad");
+    document.getElementById("errPhone").classList.remove("show");
+  });
+
+  fName.addEventListener("input", function () {
+    this.classList.remove("is-bad");
+    document.getElementById("errName").classList.remove("show");
+  });
+
+  function fail(field, errId) {
+    field.classList.add("is-bad");
+    document.getElementById(errId).classList.add("show");
+    field.scrollIntoView({ behavior: "smooth", block: "center" });
+    try { field.focus({ preventScroll: true }); } catch (e) {}
+  }
+
+  function escapeHtml(s) {
+    return String(s).replace(/[&<>"']/g, function (c) {
+      return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c];
+    });
+  }
+
+  submitBtn.addEventListener("click", function () {
+    var name = fName.value.trim();
+    var phone = fPhone.value.trim();
+    var digits = phone.replace(/\D/g, "");
+    errAll.classList.remove("show");
+
+    if (!state.item) {
+      itemChips.classList.add("is-bad");
+      errItem.classList.add("show");
+      itemChips.scrollIntoView({ behavior: "smooth", block: "center" });
+      return;
+    }
+    if (!name) { fail(fName, "errName"); return; }
+    if (digits.length < 10 || digits.length > 11) { fail(fPhone, "errPhone"); return; }
+
+    var interest = "미리아카데미 - " + state.item;
+    var memoParts = ["[품목] " + state.item];
+    var extra = fMemo.value.trim();
+    if (extra) memoParts.push("[문의] " + extra);
+    var memo = memoParts.join(" · ");
+
+    var payload = {
+      name: name,
+      phone: phone,
+      interest: interest,
+      category: interest,
+      memo: memo,
+      item: state.item
+    };
+
+    submitBtn.disabled = true;
+    submitBtn.textContent = "접수 중...";
+
+    fetch(APPS_SCRIPT_URL, {
+      method: "POST",
+      mode: "no-cors",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify(payload)
+    }).then(function () {
+      showDone(name, phone, memo);
+    }).catch(function () {
+      submitBtn.disabled = false;
+      submitBtn.textContent = "상담 신청하기";
+      errAll.textContent = "접수가 되지 않았습니다. 잠시 후 다시 눌러 주세요. (02-968-3200)";
+      errAll.classList.add("show");
+    });
+  });
+
+  function showDone(name, phone, memo) {
+    doneSum.innerHTML =
+      "<span>" + escapeHtml(name) + "</span> · " + escapeHtml(phone) + "<br>" +
+      escapeHtml(memo).replace(/\[([^\]]+)\]/g, "<span>[$1]</span>");
+    formCard.style.display = "none";
+    doneCard.hidden = false;
+    barApply.hidden = true;
+    bottomInner.classList.add("single");
+    window.scrollTo({ top: 0, behavior: "smooth" });
+  }
+})();
+</script>
+</body>
+</html>
