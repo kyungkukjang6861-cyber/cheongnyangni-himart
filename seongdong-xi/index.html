@@ -3,16 +3,16 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-<title>성동자이 리버뷰 입주 가전 30초 비대면 견적 | 롯데하이마트 청량리롯데마트점</title>
-<meta name="description" content="성동자이 리버뷰 입주민 전용 가전 견적. 4문항 30초면 신청 끝. 청량리롯데마트점 입주지정점 전담 매니저가 정리된 견적안을 보내드립니다. 02-968-3200">
+<title>성동자이리버뷰 간단 견적 신청 | 롯데하이마트 청량리롯데마트점</title>
+<meta name="description" content="성동자이리버뷰 입주민 전용 간단 견적 신청. 입주가전·입주청소·상상매트·이사 중 필요한 항목만 체크하고 연락처를 남기면 10초면 끝. 조건 떼고 실부담 총액으로 안내합니다. 02-968-3200">
 <meta name="theme-color" content="#3f060c">
 <meta property="og:type" content="website">
-<meta property="og:title" content="성동자이 리버뷰 입주 가전 30초 비대면 견적">
-<meta property="og:description" content="입주민 전용 · 4문항이면 신청 끝. 롯데하이마트 청량리롯데마트점 성동자이 입주지정점">
+<meta property="og:title" content="성동자이리버뷰 간단 견적 신청">
+<meta property="og:description" content="조건 떼고 총액 비교 · 필요한 항목만 체크하세요 | 롯데하이마트 청량리롯데마트점">
 <meta property="og:locale" content="ko_KR">
 <meta property="og:image" content="https://kyungkukjang6861-cyber.github.io/cheongnyangni-himart/seongdong-xi/poster.jpg">
-<meta property="og:image:width" content="1086">
-<meta property="og:image:height" content="1448">
+<meta property="og:image:width" content="1080">
+<meta property="og:image:height" content="1350">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://cdn.jsdelivr.net">
 <link href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard/dist/web/static/pretendard.css" rel="stylesheet">
@@ -45,6 +45,7 @@
     min-height: 100dvh;
     line-height: 1.5;
     word-break: keep-all;
+    overflow-wrap: anywhere;
   }
 
   .wrap {
@@ -80,7 +81,7 @@
   .site-head .pipe { color: rgba(255,255,255,0.3); }
 
   /* 히어로 */
-  .hero { padding: 20px 2px 18px; text-align: center; }
+  .hero { padding: 18px 2px 16px; text-align: center; }
   .eyebrow {
     margin: 0 0 8px;
     font-size: 10.5px;
@@ -101,12 +102,26 @@
     margin: 10px 0 0;
     font-size: 13.5px;
     font-weight: 600;
-    color: rgba(255,255,255,0.78);
+    color: rgba(255,255,255,0.8);
   }
   .hero .sub em {
     font-style: normal;
     color: var(--gold);
     font-weight: 800;
+  }
+  .hero-note {
+    margin: 12px auto 0;
+    max-width: 400px;
+    padding: 7px 12px;
+    border-radius: 999px;
+    display: block;
+    width: fit-content;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: -0.01em;
+    color: rgba(255,255,255,0.86);
+    background: rgba(255,255,255,0.07);
+    border: 1px solid rgba(255,255,255,0.1);
   }
 
   /* 카드 */
@@ -136,24 +151,8 @@
     white-space: nowrap;
   }
 
-  .progress {
-    height: 5px;
-    margin: 12px 0 20px;
-    border-radius: 999px;
-    background: #eeeeef;
-    overflow: hidden;
-  }
-  .progress > i {
-    display: block;
-    height: 100%;
-    width: 0%;
-    border-radius: 999px;
-    background: var(--red);
-    transition: width .32s cubic-bezier(.4,0,.2,1);
-  }
-
-  .q { margin-bottom: 18px; }
-  .q:last-of-type { margin-bottom: 6px; }
+  .q { margin: 18px 0 0; }
+  .q:first-of-type { margin-top: 16px; }
   .qlabel {
     margin: 0 0 9px;
     display: flex;
@@ -211,7 +210,7 @@
   .divider {
     height: 1px;
     background: var(--line);
-    margin: 20px 0 18px;
+    margin: 22px 0 18px;
   }
   .field-wrap { margin-bottom: 12px; }
   .field-label {
@@ -256,7 +255,7 @@
   .field.hidden { display: none; }
   .err {
     display: none;
-    margin: 6px 2px 0;
+    margin: 8px 2px 0;
     font-size: 12px;
     font-weight: 700;
     color: var(--red);
@@ -289,6 +288,34 @@
     font-weight: 600;
     color: #9b9ea4;
     letter-spacing: -0.01em;
+  }
+
+  /* 하단 바로 문의 */
+  .quick-links {
+    margin-top: 14px;
+    display: grid;
+    gap: 8px;
+  }
+  .btn-line {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 7px;
+    padding: 14px 16px;
+    border-radius: 13px;
+    font-size: 15px;
+    font-weight: 800;
+    letter-spacing: -0.02em;
+    text-decoration: none;
+    transition: transform .12s ease;
+  }
+  .btn-line:active { transform: translateY(1px); }
+  .btn-tel { background: #131313; color: #fff; }
+  .btn-kakao { background: #fee500; color: #191919; }
+  .btn-pkg {
+    background: rgba(255,255,255,0.07);
+    border: 1px solid rgba(242,197,102,0.4);
+    color: var(--gold);
   }
 
   /* 완료 화면 */
@@ -338,20 +365,6 @@
     gap: 8px;
     margin-top: 18px;
   }
-  .btn-line {
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    gap: 7px;
-    padding: 14px 16px;
-    border-radius: 12px;
-    font-size: 15px;
-    font-weight: 800;
-    letter-spacing: -0.02em;
-    text-decoration: none;
-  }
-  .btn-kakao { background: #fee500; color: #191919; }
-  .btn-tel { background: #131313; color: #fff; }
 
   /* 혜택 */
   .benefits {
@@ -419,55 +432,45 @@
 
   <section class="hero">
     <p class="eyebrow">SEONGDONG XI RIVERVIEW</p>
-    <h1>성동자이 리버뷰<br><span>입주 가전 견적</span></h1>
-    <p class="sub">입주민 전용 · <em>30초</em> 비대면 견적</p>
+    <h1>성동자이리버뷰<br><span>간단 견적 신청</span></h1>
+    <p class="sub">조건 떼고 총액 비교 · <em>필요한 항목만 체크하세요</em></p>
+    <p class="hero-note">청량리 주요 신규 입주 단지 입주박람회 지정점 다수 참여 · 쇼핑몰 메인 위치</p>
   </section>
 
   <!-- 신청 카드 -->
   <main class="card" id="formCard">
     <div class="card-head">
-      <h2>입주민 전용 견적 신청</h2>
-      <span class="qcount">4문항</span>
+      <h2>10초 간단 견적 신청</h2>
+      <span class="qcount">약 10초</span>
     </div>
-    <div class="progress"><i id="bar" style="width:25%"></i></div>
 
     <div class="q">
-      <p class="qlabel"><b>1</b> 입주하실 단지</p>
-      <div class="chips" data-group="site">
-        <button type="button" class="chip is-on" data-value="성동자이 리버뷰">성동자이 리버뷰</button>
-        <button type="button" class="chip" data-value="그 밖의 아파트">그 밖의 아파트</button>
+      <p class="qlabel"><b>1</b> 필요 서비스 <small>여러 개 선택</small></p>
+      <div class="chips" data-group="service" data-multi="1">
+        <button type="button" class="chip is-on" data-value="입주가전" aria-pressed="true">입주가전</button>
+        <button type="button" class="chip" data-value="입주청소" aria-pressed="false">입주청소</button>
+        <button type="button" class="chip" data-value="상상매트" aria-pressed="false">상상매트</button>
+        <button type="button" class="chip" data-value="이사" aria-pressed="false">이사</button>
       </div>
-      <input id="siteEtc" class="field hidden" style="margin-top:9px" placeholder="단지명을 입력해 주세요" maxlength="40">
+      <p class="err" id="errService">필요한 서비스를 하나 이상 선택해 주세요.</p>
     </div>
 
     <div class="q">
-      <p class="qlabel"><b>2</b> 입주 예정월</p>
-      <div class="chips" data-group="month">
-        <button type="button" class="chip" data-value="2027년 1월">2027년 1월</button>
-        <button type="button" class="chip" data-value="2월">2월</button>
-        <button type="button" class="chip" data-value="3월">3월</button>
-        <button type="button" class="chip" data-value="4월 이후">4월 이후</button>
-        <button type="button" class="chip" data-value="미정">미정</button>
+      <p class="qlabel"><b>2</b> 입주 예정 시기</p>
+      <div class="chips" data-group="when">
+        <button type="button" class="chip" data-value="1개월 이내" aria-pressed="false">1개월 이내</button>
+        <button type="button" class="chip" data-value="2~3개월" aria-pressed="false">2~3개월</button>
+        <button type="button" class="chip" data-value="3개월 이후" aria-pressed="false">3개월 이후</button>
       </div>
+      <p class="err" id="errWhen">입주 예정 시기를 선택해 주세요.</p>
     </div>
 
     <div class="q">
-      <p class="qlabel"><b>3</b> 관심 브랜드</p>
-      <div class="chips" data-group="brand">
-        <button type="button" class="chip" data-value="LG">LG</button>
-        <button type="button" class="chip" data-value="삼성">삼성</button>
-        <button type="button" class="chip" data-value="둘 다 비교">둘 다 비교</button>
-      </div>
-    </div>
-
-    <div class="q">
-      <p class="qlabel"><b>4</b> 필요한 품목 <small>여러 개 선택</small></p>
-      <div class="chips" data-group="items" data-multi="1">
-        <button type="button" class="chip" data-value="냉장고">냉장고</button>
-        <button type="button" class="chip" data-value="세탁·건조">세탁·건조</button>
-        <button type="button" class="chip" data-value="TV">TV</button>
-        <button type="button" class="chip" data-value="에어컨">에어컨</button>
-        <button type="button" class="chip" data-value="청소기">청소기</button>
+      <p class="qlabel"><b>3</b> 궁금한 방식 <small>선택</small></p>
+      <div class="chips" data-group="method">
+        <button type="button" class="chip" data-value="구독 vs 구매 비교" aria-pressed="false">구독 vs 구매 비교</button>
+        <button type="button" class="chip" data-value="최저 실부담 총액" aria-pressed="false">최저 실부담 총액</button>
+        <button type="button" class="chip" data-value="기타·상담 후 결정" aria-pressed="false">기타·상담 후 결정</button>
       </div>
     </div>
 
@@ -486,40 +489,47 @@
     </div>
 
     <div class="field-wrap" style="margin-bottom:0">
-      <label class="field-label" for="fMemo">추가 문의 / 동·호수 타입 <em>(선택)</em></label>
-      <input id="fMemo" class="field" type="text" placeholder="예) 101동 1503호, 34평" maxlength="120">
+      <label class="field-label" for="fMemo">한 줄 메모 <em>(선택)</em></label>
+      <input id="fMemo" class="field" type="text" placeholder="예) 34평, 냉장고·세탁기 / 2월 초 입주" maxlength="120">
     </div>
 
     <p class="err" id="errAll" style="margin-top:10px">입력하지 못한 항목이 있습니다. 다시 확인해 주세요.</p>
 
-    <button type="button" class="cta" id="submitBtn">신청하기</button>
+    <button type="button" class="cta" id="submitBtn">간단 견적 신청하기</button>
     <p class="cta-note">상담 목적 외에는 사용하지 않습니다</p>
   </main>
 
   <!-- 완료 카드 -->
   <main class="card done-card" id="doneCard" hidden>
     <div class="done-mark">✅</div>
-    <h2>비대면 견적 신청이<br>완료되었습니다!</h2>
-    <p>청량리롯데마트점 전담 매니저가 정리된 견적안을 메시지로 보내드릴게요.</p>
+    <h2>간단 견적 신청이<br>완료되었습니다!</h2>
+    <p>청량리롯데마트점에서 확인 후 연락드리겠습니다. 급하신 문의는 매장 전화로 편하게 주세요.</p>
     <div class="sum" id="doneSum"></div>
     <div class="done-actions">
-      <a class="btn-line btn-kakao" href="https://pf.kakao.com/_ZmuCxl/chat" target="_blank" rel="noopener">카카오톡으로 문의하기</a>
-      <a class="btn-line btn-tel" href="tel:02-968-3200">매장 전화 02-968-3200</a>
+      <a class="btn-line btn-tel" href="tel:029683200">전화 바로 문의 (02-968-3200)</a>
+      <a class="btn-line btn-kakao" href="https://pf.kakao.com/_ZmuCxl/chat" target="_blank" rel="noopener">카카오톡으로 상담하기</a>
+      <a class="btn-line btn-pkg" href="../seongdong-xi-package/">원스톱 입주패키지 자세히 보기 →</a>
     </div>
   </main>
+
+  <!-- 하단 바로 문의 -->
+  <nav class="quick-links" aria-label="바로 문의">
+    <a class="btn-line btn-tel" href="tel:029683200">전화 바로 문의 (02-968-3200)</a>
+    <a class="btn-line btn-pkg" href="../seongdong-xi-package/">원스톱 입주패키지 자세히 보기 →</a>
+  </nav>
 
   <section class="benefits">
     <div class="benefit">
       <span class="b-ico">1</span>
-      <p>입주민 공동구매 <b>최대 60%</b> + 입주지정점 추가 할인</p>
+      <p>삼세페 × 엘라쇼 × 롯데몰 오픈 · <b>사전 ~1/7 · 본행사 1/8~1/10</b></p>
     </div>
     <div class="benefit">
       <span class="b-ico">2</span>
-      <p>삼성 삼세페 · LG 엘라쇼 <b>한자리에서 비교</b></p>
+      <p>구독 vs 구매, 조건 떼고 <b>실부담 총액 비교</b></p>
     </div>
     <div class="benefit">
       <span class="b-ico">3</span>
-      <p>청량리롯데마트점 6층 · <b>02-968-3200</b></p>
+      <p>입주가전 · 입주청소 · 상상매트 · 이사 <b>원스톱</b></p>
     </div>
   </section>
 
@@ -527,23 +537,35 @@
     <strong>롯데하이마트 청량리롯데마트점</strong><br>
     서울 동대문구 왕산로 214 (전농동), 롯데마트 6층<br>
     영업시간 10:30~21:00 (둘째·넷째 수요일 휴무)
-    <div class="disc">최대 혜택은 모델·구매 조건에 따라 다르며, 매장에서 확인 후 안내 드립니다.</div>
+    <div class="disc">입주청소·상상매트·이사는 연계 상담으로 진행되며, 세부 내용과 비용은 상담 시 안내드립니다.<br>상세 혜택은 모델·결제 조건에 따라 달라질 수 있으며, 매장에서 확인 후 안내드립니다.</div>
   </footer>
 </div>
 
 <script>
 (function () {
   var APPS_SCRIPT_URL = "https://script.google.com/macros/s/AKfycbxuhOju66qlg1Oi8g1j6OG2Vwb941z7HXRZMYLM9Poxsb23GP7cvpG0Vi9b_3Gm4jC9/exec";
+  var SERVICES = ["입주가전", "입주청소", "상상매트", "이사"];
 
   var state = {
-    site: "성동자이 리버뷰",
-    month: "",
-    brand: "",
-    items: []
+    services: ["입주가전"],
+    when: "",
+    method: ""
   };
 
-  var bar = document.getElementById("bar");
-  var siteEtc = document.getElementById("siteEtc");
+  // 패키지 페이지에서 넘어올 때 ?svc=입주청소,이사 로 미리 선택
+  try {
+    var params = new URLSearchParams(window.location.search);
+    var svc = params.get("svc") || params.get("service") || "";
+    if (svc) {
+      var picked = svc.split(/[,\/|]/).map(function (s) { return s.trim(); }).filter(function (s) {
+        return SERVICES.indexOf(s) > -1;
+      });
+      if (picked.length) {
+        state.services = picked.filter(function (v, i, a) { return a.indexOf(v) === i; });
+      }
+    }
+  } catch (e) {}
+
   var fName = document.getElementById("fName");
   var fPhone = document.getElementById("fPhone");
   var fMemo = document.getElementById("fMemo");
@@ -551,19 +573,8 @@
   var formCard = document.getElementById("formCard");
   var doneCard = document.getElementById("doneCard");
   var doneSum = document.getElementById("doneSum");
-
-  function answered() {
-    var n = 0;
-    if (state.site) n++;
-    if (state.month) n++;
-    if (state.brand) n++;
-    if (state.items.length) n++;
-    return n;
-  }
-
-  function paintProgress() {
-    bar.style.width = Math.round((answered() / 4) * 100) + "%";
-  }
+  var errService = document.getElementById("errService");
+  var errWhen = document.getElementById("errWhen");
 
   function chipOn(btn, on) {
     btn.classList.toggle("is-on", on);
@@ -581,36 +592,34 @@
     var buttons = group.querySelectorAll(".chip");
 
     buttons.forEach(function (btn) {
-      btn.setAttribute("aria-pressed", btn.classList.contains("is-on") ? "true" : "false");
-      btn.addEventListener("click", function () {
-        var value = btn.getAttribute("data-value");
+      var value = btn.getAttribute("data-value");
 
+      if (multi) {
+        chipOn(btn, state.services.indexOf(value) > -1);
+      } else {
+        btn.setAttribute("aria-pressed", "false");
+      }
+
+      btn.addEventListener("click", function () {
         if (multi) {
-          var i = state.items.indexOf(value);
+          var i = state.services.indexOf(value);
           if (i > -1) {
-            state.items.splice(i, 1);
+            state.services.splice(i, 1);
             chipOn(btn, false);
           } else {
-            state.items.push(value);
+            state.services.push(value);
             chipOn(btn, true);
           }
+          if (state.services.length) errService.classList.remove("show");
         } else {
           var already = state[key] === value;
           state[key] = already ? "" : value;
           buttons.forEach(function (b) { chipOn(b, !already && b === btn); });
+          if (key === "when" && state.when) errWhen.classList.remove("show");
         }
-
-        if (key === "site") {
-          siteEtc.classList.toggle("hidden", state.site !== "그 밖의 아파트");
-          if (state.site === "그 밖의 아파트") siteEtc.focus();
-        }
-
-        paintProgress();
       });
     });
   });
-
-  siteEtc.addEventListener("input", function () { siteEtc.classList.remove("is-bad"); });
 
   function formatPhone(v) {
     var d = v.replace(/\D/g, "").slice(0, 11);
@@ -635,23 +644,20 @@
     document.getElementById("errName").classList.remove("show");
   });
 
-  function siteLabel() {
-    if (state.site === "그 밖의 아파트") {
-      var t = siteEtc.value.trim();
-      return t ? "그 밖의 아파트(" + t + ")" : "그 밖의 아파트";
-    }
-    return state.site || "미선택";
+  function escapeHtml(s) {
+    return String(s).replace(/[&<>"']/g, function (c) {
+      return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c];
+    });
   }
 
   function buildMemo() {
     var parts = [
-      "[단지] " + siteLabel(),
-      "[입주] " + (state.month || "미정"),
-      "[브랜드] " + (state.brand || "미선택"),
-      "[품목] " + (state.items.length ? state.items.join(", ") : "미선택")
+      "[서비스] " + (state.services.length ? state.services.join(", ") : "미선택"),
+      "[입주시기] " + (state.when || "미선택"),
+      "[방식] " + (state.method || "미선택")
     ];
     var extra = fMemo.value.trim();
-    if (extra) parts.push("[문의] " + extra);
+    if (extra) parts.push("[메모] " + extra);
     return parts.join(" · ");
   }
 
@@ -662,6 +668,11 @@
     try { field.focus({ preventScroll: true }); } catch (e) {}
   }
 
+  function showErr(el) {
+    el.classList.add("show");
+    el.scrollIntoView({ behavior: "smooth", block: "center" });
+  }
+
   submitBtn.addEventListener("click", function () {
     var name = fName.value.trim();
     var phone = fPhone.value.trim();
@@ -669,10 +680,12 @@
     var errAll = document.getElementById("errAll");
     errAll.classList.remove("show");
 
+    if (!state.services.length) { showErr(errService); return; }
+    if (!state.when) { showErr(errWhen); return; }
     if (!name) { fail(fName, "errName"); return; }
     if (digits.length < 10 || digits.length > 11) { fail(fPhone, "errPhone"); return; }
 
-    var category = "성동자이 입주견적";
+    var category = "성동자이 간단DB";
     var memo = buildMemo();
 
     var payload = {
@@ -681,10 +694,10 @@
       interest: category,
       category: category,
       memo: memo,
-      site: siteLabel(),
-      move_in: state.month,
-      brand: state.brand,
-      items: state.items.join(",")
+      site: "성동자이 리버뷰",
+      service: state.services.join(","),
+      move_in: state.when,
+      method: state.method
     };
 
     submitBtn.disabled = true;
@@ -699,7 +712,7 @@
       showDone(name, phone, memo);
     }).catch(function () {
       submitBtn.disabled = false;
-      submitBtn.textContent = "신청하기";
+      submitBtn.textContent = "간단 견적 신청하기";
       errAll.textContent = "접수가 되지 않았습니다. 잠시 후 다시 눌러 주세요. (02-968-3200)";
       errAll.classList.add("show");
     });
@@ -707,14 +720,12 @@
 
   function showDone(name, phone, memo) {
     doneSum.innerHTML =
-      "<span>" + name + "</span> · " + phone + "<br>" +
-      memo.replace(/\[([^\]]+)\]/g, "<span>[$1]</span>");
+      "<span>" + escapeHtml(name) + "</span> · " + escapeHtml(phone) + "<br>" +
+      escapeHtml(memo).replace(/\[([^\]]+)\]/g, "<span>[$1]</span>");
     formCard.style.display = "none";
     doneCard.hidden = false;
     window.scrollTo({ top: 0, behavior: "smooth" });
   }
-
-  paintProgress();
 })();
 </script>
 </body>
