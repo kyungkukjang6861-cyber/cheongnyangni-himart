@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>청량리 롯데몰 OPEN 가전 세일 릴스 (1080x1920, 20초)</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1080px;height:1920px;overflow:hidden;background:#000}
+body{font-family:'WenQuanYi Zen Hei','Noto Sans CJK KR','Malgun Gothic',sans-serif;color:#fff}
+#stage{position:relative;width:1080px;height:1920px;overflow:hidden;background:#000}
+.scene{position:absolute;left:0;top:0;width:1080px;height:1920px;overflow:hidden;opacity:0}
+.layer{position:absolute;left:0;top:0;width:1080px;height:1920px;overflow:hidden}
+.blur{position:absolute;left:-80px;top:-80px;width:1240px;height:2080px;object-fit:cover;filter:blur(30px) brightness(.5);transform-origin:50% 50%}
+.fit{position:absolute;left:0;width:1080px;transform-origin:50% 50%}
+.shade{position:absolute;left:0;top:0;width:1080px;height:1920px;background:linear-gradient(180deg,rgba(0,0,0,.45) 0%,rgba(0,0,0,0) 28%,rgba(0,0,0,0) 58%,rgba(0,0,0,.8) 100%)}
+.t{position:absolute;left:0;width:1080px;text-align:center;white-space:nowrap;font-weight:900;text-shadow:0 6px 28px rgba(0,0,0,.6);opacity:0}
+.pill{display:inline-block;padding:14px 38px;border-radius:999px;background:#C8102E;color:#fff}
+.pill.y{background:#FFD400;color:#C8102E}
+.pill.b{background:#1428A0;color:#fff}
+.pill.r{background:#A50034;color:#fff}
+.ribbon{display:inline-block;padding:14px 46px;background:#FFD400;color:#C8102E;font-size:60px;font-weight:900;transform:skewX(-8deg)}
+.box{position:absolute;left:360px;top:0;width:360px;height:300px}
+.box-body{position:absolute;left:0;top:110px;width:360px;height:190px}
+.box-lid{position:absolute;left:0;top:58px;width:360px;height:62px;transform-origin:0% 100%}
+.shadow{position:absolute;left:370px;top:1000px;width:340px;height:50px;border-radius:50%;background:radial-gradient(ellipse at center,rgba(0,0,0,.75) 0%,rgba(0,0,0,0) 70%);opacity:0}
+.item{position:absolute;left:0;top:0;width:220px;height:200px;display:flex;flex-direction:column;align-items:center;justify-content:center;opacity:0}
+.item svg{width:180px;height:auto;filter:drop-shadow(0 10px 16px rgba(0,0,0,.45))}
+.lab{margin-top:8px;padding:6px 20px;border-radius:999px;background:rgba(0,0,0,.65);color:#fff;font-size:42px;font-weight:900;white-space:nowrap}
+.bag{position:absolute;left:0;top:0;width:200px;height:260px;opacity:0}
+.bus{position:absolute;left:0;top:330px;width:900px;height:1125px}
+.vign{position:absolute;left:0;top:0;width:1080px;height:1920px;background:radial-gradient(ellipse at center,rgba(0,0,0,0) 55%,rgba(0,0,0,.35) 100%);pointer-events:none}
+</style>
+</head>
+<body>
+<div id="stage">
+
+  <!-- S1 0.0-3.2s : 건물 전경 + 오픈 카운트 -->
+  <div class="scene" id="s1">
+    <div class="layer">
+      <img class="blur" id="s1b" src="assets/building-dusk.jpg" alt="">
+      <img class="fit" id="s1f" src="assets/building-dusk.jpg" alt="" style="top:724px;height:472px">
+      <div class="shade"></div>
+    </div>
+    <div class="t" id="s1r" style="top:868px"><span class="ribbon" id="s1rs">청량리 하이마트 연말 세일</span></div>
+    <div class="t" id="s1k" style="top:190px;font-size:52px;color:#FFD400">청량리 롯데몰 OPEN까지</div>
+    <div class="t" id="s1t1" style="top:1300px;font-size:104px">청량리 롯데몰</div>
+    <div class="t" id="s1t2" style="top:1430px;font-size:128px;color:#FFD400;letter-spacing:-2px">1월 1일 OPEN</div>
+    <div class="t" id="s1sub" style="top:1660px;font-size:44px">롯데하이마트 청량리롯데마트점 · 롯데마트 6층</div>
+    <div class="vign"></div>
+  </div>
+
+  <!-- S2 3.0-6.6s : 선물 상자 낙하 → 가전 등장 -->
+  <div class="scene" id="s2">
+    <div class="layer">
+      <img class="blur" id="s2b" src="assets/bg-street.jpg" alt="">
+      <img class="fit" id="s2f" src="assets/bg-street.jpg" alt="" style="top:678px;height:565px">
+      <div class="shade"></div>
+    </div>
+    <div class="t" id="s2k" style="top:190px;font-size:72px">선물 상자가 떨어졌다!</div>
+    <div class="shadow" id="s2sh"></div>
+    <div class="box" id="s2box">
+      <div class="box-body" id="s2body"></div>
+      <div class="box-lid" id="s2lid"></div>
+    </div>
+    <div id="s2items"></div>
+    <div class="t" id="s2bot" style="top:1540px;font-size:56px">핸드폰 · 노트북 · AI안경 · 게임기 · 가전</div>
+    <div class="vign"></div>
+  </div>
+
+  <!-- S3 6.4-9.6s : 버스 광고 지나감 -->
+  <div class="scene" id="s3">
+    <div class="layer">
+      <img class="blur" id="s3b" src="assets/bg-street.jpg" alt="">
+      <img class="fit" id="s3f" src="assets/bg-street.jpg" alt="" style="top:678px;height:565px">
+      <div class="shade"></div>
+    </div>
+    <img class="bus" id="s3bus" src="assets/bus-poster.jpg" alt="">
+    <div class="t" id="s3k" style="top:170px;font-size:68px">버스에도, 정류장에도 OPEN 세일</div>
+    <div class="t" id="s3bot" style="top:1560px;font-size:60px;color:#FFD400">장차하는 버스까지 청량리 OPEN 중</div>
+    <div class="vign"></div>
+  </div>
+
+  <!-- S4 9.4-12.6s : 쇼핑백 들고 걷는 거리 -->
+  <div class="scene" id="s4">
+    <div class="layer">
+      <img class="blur" id="s4b" src="assets/bg-street.jpg" alt="">
+      <img class="fit" id="s4f" src="assets/bg-street.jpg" alt="" style="top:678px;height:565px">
+      <div class="shade"></div>
+    </div>
+    <div class="t" id="s4k" style="top:170px;font-size:60px">가전 쇼핑백 들고 청량리 거리를 걷다</div>
+    <div id="s4bags"></div>
+    <div class="t" id="s4bot" style="top:1500px;font-size:66px;color:#FFD400">연말 가전 쇼핑, 지금 청량리에서</div>
+    <div class="vign"></div>
+  </div>
+
+  <!-- S5 12.4-16.2s : 매장 입구 → 안으로 -->
+  <div class="scene" id="s5">
+    <div class="layer">
+      <img class="fit" id="s5f" src="assets/store-entrance.jpg" alt="" style="top:0;height:1920px;width:1080px;object-fit:cover;transform-origin:50% 30%">
+      <div class="shade"></div>
+    </div>
+    <div class="t" id="s5k" style="top:170px"><span class="pill y" style="font-size:56px">매장 안은 지금 세일 중</span></div>
+    <div class="t" id="s5a" style="top:1100px"><span class="pill b" style="font-size:112px">삼성 삼세페</span></div>
+    <div class="t" id="s5b" style="top:1250px"><span class="pill r" style="font-size:112px">LG 엘라쇼</span></div>
+    <div class="t" id="s5c" style="top:1420px;font-size:90px;color:#FFD400">세일페스타 진행 중</div>
+    <div class="t" id="s5d" style="top:1600px;font-size:50px">핸드폰 · 노트북 · AI안경 · 게임기 · 가전</div>
+    <div class="vign"></div>
+  </div>
+
+  <!-- S6 16.0-18.6s : 이사·웨딩 가전 -->
+  <div class="scene" id="s6">
+    <div class="layer">
+      <img class="blur" id="s6b" src="assets/wedding-banner.jpg" alt="">
+      <img class="fit" id="s6f" src="assets/wedding-banner.jpg" alt="" style="top:363px;height:1194px">
+      <div class="shade"></div>
+    </div>
+    <div class="t" id="s6k" style="top:170px"><span class="pill y" style="font-size:60px">입주 · 웨딩 가전 세일 진행 중</span></div>
+    <div class="vign"></div>
+  </div>
+
+  <!-- S7 18.4-20.0s : 엔드카드 -->
+  <div class="scene" id="s7" style="background:radial-gradient(ellipse at center,#E31E24 0%,#C8102E 55%,#8C0A20 100%)">
+    <div class="t" id="s7a" style="top:400px;font-size:110px">롯데하이마트</div>
+    <div class="t" id="s7b" style="top:545px;font-size:96px;color:#FFD400">청량리롯데마트점</div>
+    <div class="t" id="s7c" style="top:720px;font-size:130px">1월 1일(금)</div>
+    <div class="t" id="s7d" style="top:880px;font-size:250px;letter-spacing:-6px">OPEN</div>
+    <div class="t" id="s7e" style="top:1130px"><span class="pill y" style="font-size:56px">사전오픈행사 12월 31일(목)까지</span></div>
+    <div class="t" id="s7f" style="top:1280px;font-size:58px">롯데마트 6층 · 02-968-3200</div>
+    <div class="t" id="s7g" style="top:1420px;font-size:64px;color:#FFD400">삼세페 · 엘라쇼 · 세일페스타</div>
+    <div class="vign"></div>
+  </div>
+
+</div>
+
+<script>
+const $ = id => document.getElementById(id);
+const clamp = (x, a = 0, b = 1) => Math.min(b, Math.max(a, x));
+const ease = x => { x = clamp(x); return 1 - Math.pow(1 - x, 3); };
+const eio = x => { x = clamp(x); return x < .5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2; };
+const bounceOut = x => { x = clamp(x); const n = 7.5625, d = 2.75;
+  if (x < 1 / d) return n * x * x;
+  if (x < 2 / d) return n * (x -= 1.5 / d) * x + .75;
+  if (x < 2.5 / d) return n * (x -= 2.25 / d) * x + .9375;
+  return n * (x -= 2.625 / d) * x + .984375; };
+const lerp = (a, b, p) => a + (b - a) * p;
+
+function rise(el, lt, start, dur = .6, dy = 60) {
+  const p = clamp((lt - start) / dur);
+  el.style.opacity = ease(p).toFixed(3);
+  el.style.transform = `translateY(${((1 - ease(p)) * dy).toFixed(1)}px)`;
+}
+// 카메라 흔들림 + 천천히 밀고 들어가는 움직임
+function bgMove(ids, lt, dur, s0, s1) {
+  const s = lerp(s0, s1, ease(lt / dur));
+  const hx = Math.sin(lt * 2.3) * 2.5, hy = Math.cos(lt * 1.7) * 2.5;
+  ids.forEach(id => { $(id).style.transform = `translate(${hx.toFixed(2)}px,${hy.toFixed(2)}px) scale(${s.toFixed(4)})`; });
+}
+
+const ICON = {
+  phone: `<svg viewBox="0 0 120 160"><rect x="18" y="4" width="84" height="152" rx="16" fill="#1c1c1e" stroke="#bbb" stroke-width="4"/><rect x="26" y="18" width="68" height="124" rx="6" fill="#4aa3ff"/><rect x="50" y="8" width="20" height="5" rx="2" fill="#555"/></svg>`,
+  laptop: `<svg viewBox="0 0 160 120"><rect x="18" y="8" width="124" height="80" rx="8" fill="#2b2b2e" stroke="#bbb" stroke-width="4"/><rect x="26" y="16" width="108" height="64" fill="#7fd1ff"/><path d="M4 94 H156 L146 112 H14 Z" fill="#c9c9cf"/></svg>`,
+  glasses: `<svg viewBox="0 0 160 120"><path d="M10 40 H150" stroke="#222" stroke-width="8"/><rect x="14" y="40" width="54" height="36" rx="16" fill="#1a1a1a" stroke="#222" stroke-width="6"/><rect x="92" y="40" width="54" height="36" rx="16" fill="#1a1a1a" stroke="#222" stroke-width="6"/><rect x="22" y="48" width="38" height="20" rx="8" fill="#6fe3ff" opacity=".75"/><rect x="100" y="48" width="38" height="20" rx="8" fill="#6fe3ff" opacity=".75"/></svg>`,
+  console: `<svg viewBox="0 0 160 120"><rect x="8" y="30" width="144" height="60" rx="26" fill="#2e2e33" stroke="#999" stroke-width="3"/><rect x="34" y="52" width="26" height="8" fill="#ddd"/><rect x="43" y="43" width="8" height="26" fill="#ddd"/><circle cx="108" cy="50" r="6" fill="#ff5a5a"/><circle cx="124" cy="66" r="6" fill="#5ad16a"/></svg>`,
+  tv: `<svg viewBox="0 0 180 120"><rect x="6" y="8" width="168" height="90" rx="8" fill="#111" stroke="#bbb" stroke-width="4"/><rect x="16" y="18" width="148" height="70" fill="#1f4e8c"/><path d="M50 98 L40 116 M130 98 L140 116" stroke="#888" stroke-width="5"/></svg>`,
+  fridge: `<svg viewBox="0 0 120 160"><rect x="16" y="4" width="88" height="152" rx="10" fill="#e9edf2" stroke="#999" stroke-width="4"/><line x1="16" y1="58" x2="104" y2="58" stroke="#999" stroke-width="4"/><rect x="92" y="18" width="6" height="26" rx="3" fill="#777"/><rect x="92" y="70" width="6" height="60" rx="3" fill="#777"/></svg>`
+};
+const ITEMS = [
+  { k: 'phone',   lab: '핸드폰',  x: 190, y: 700 },
+  { k: 'laptop',  lab: '노트북',  x: 890, y: 690 },
+  { k: 'glasses', lab: 'AI안경',  x: 200, y: 1010 },
+  { k: 'console', lab: '게임기',  x: 880, y: 1040 },
+  { k: 'tv',      lab: 'TV',      x: 540, y: 560 },
+  { k: 'fridge',  lab: '냉장고',  x: 780, y: 1250 }
+];
+const BAG_COLORS = ['#C8102E', '#FFD400', '#ffffff', '#1428A0'];
+
+// 상자 (선물 포장) 그리기
+$('s2body').innerHTML = `<svg viewBox="0 0 360 190" width="360" height="190"><rect x="0" y="0" width="360" height="190" rx="8" fill="#B3001B"/><rect x="150" y="0" width="60" height="190" fill="#FFD400"/><rect x="0" y="60" width="360" height="0" fill="none"/></svg>`;
+$('s2lid').innerHTML = `<svg viewBox="0 0 360 62" width="360" height="62"><rect x="0" y="0" width="360" height="62" rx="6" fill="#E31E24"/><rect x="150" y="0" width="60" height="62" fill="#FFD400"/><ellipse cx="150" cy="-6" rx="34" ry="22" fill="#FFD400"/><ellipse cx="210" cy="-6" rx="34" ry="22" fill="#FFD400"/></svg>`;
+
+// 가전 아이템 생성
+$('s2items').innerHTML = ITEMS.map((it, i) =>
+  `<div class="item" id="it${i}"><div>${ICON[it.k]}</div><div class="lab">${it.lab}</div></div>`).join('');
+
+// 쇼핑백 생성
+const BAG_SVG = c => `<svg viewBox="0 0 200 260" width="200" height="260"><path d="M62 92 Q62 22 100 22 Q138 22 138 92" fill="none" stroke="#333" stroke-width="10"/><rect x="18" y="86" width="164" height="170" rx="10" fill="${c}" stroke="#222" stroke-width="3"/><text x="100" y="186" text-anchor="middle" font-size="30" font-weight="900" fill="${c === '#ffffff' || c === '#FFD400' ? '#C8102E' : '#fff'}">하이마트</text></svg>`;
+$('s4bags').innerHTML = [0, 1, 2].map(i => `<div class="bag" id="bag${i}">${BAG_SVG(BAG_COLORS[i])}</div>`).join('');
+
+function sceneFade(id, t, a, b) {
+  const o = (t < a || t > b) ? 0 : Math.min(1, (t - a) / 0.3, (b - t) / 0.3);
+  $(id).style.opacity = o.toFixed(3);
+}
+
+function s1(lt) {
+  bgMove(['s1b', 's1f'], lt, 3.2, 1.0, 1.07);
+  rise($('s1k'), lt, .2, .5, 40);
+  $('s1r').style.opacity = ease((lt - .3) / .4).toFixed(3);
+  $('s1rs').style.transform = `translateX(${((1 - ease((lt - .3) / .6)) * -1100).toFixed(1)}px) skewX(-8deg)`;
+  rise($('s1t1'), lt, .6, .6, 60);
+  rise($('s1t2'), lt, .9, .6, 60);
+  rise($('s1sub'), lt, 1.4, .6, 30);
+}
+
+function s2(lt) {
+  bgMove(['s2b', 's2f'], lt, 3.6, 1.0, 1.05);
+  rise($('s2k'), lt, .1, .5, 40);
+  // 상자 낙하 (바운스)
+  const fallP = clamp(lt / .9);
+  const by = lerp(-320, 730, bounceOut(fallP));
+  $('s2box').style.transform = `translateY(${by.toFixed(1)}px)`;
+  // 그림자
+  const sh = $('s2sh');
+  sh.style.opacity = (.7 * fallP).toFixed(3);
+  sh.style.transform = `scale(${lerp(.25, 1, bounceOut(fallP)).toFixed(3)})`;
+  // 뚜껑 열림
+  const lidA = lt < 1.2 ? 0 : -125 * eio((lt - 1.2) / .45);
+  $('s2lid').style.transform = `rotate(${lidA.toFixed(2)}deg)`;
+  // 가전 튀어나옴
+  ITEMS.forEach((it, i) => {
+    const el = $('it' + i);
+    const st = 1.35 + i * .13;
+    const p = eio((lt - st) / .6);
+    if (p <= 0) { el.style.opacity = 0; return; }
+    const x = lerp(540, it.x, p);
+    const y = lerp(880, it.y, p) - 220 * Math.sin(Math.PI * p);
+    el.style.left = (x - 110).toFixed(1) + 'px';
+    el.style.top = (y - 100).toFixed(1) + 'px';
+    el.style.transform = `scale(${lerp(.3, 1, p).toFixed(3)}) rotate(${(lerp(-25, 0, p)).toFixed(2)}deg)`;
+    el.style.opacity = Math.min(1, p * 2.5).toFixed(3);
+  });
+  rise($('s2bot'), lt, 2.7, .6, 40);
+}
+
+function s3(lt) {
+  bgMove(['s3b', 's3f'], lt, 3.2, 1.0, 1.06);
+  // 버스 광고판: 오른쪽에서 들어와 멈춘 뒤 왼쪽으로 빠짐
+  let x;
+  if (lt < 1.2) x = lerp(1120, 90, eio(lt / 1.2));
+  else if (lt < 2.6) x = 90;
+  else x = 90 - 1250 * eio((lt - 2.6) / .6);
+  $('s3bus').style.transform = `translateX(${(x - 90).toFixed(1)}px)`;
+  rise($('s3k'), lt, .2, .5, 40);
+  rise($('s3bot'), lt, .8, .6, 40);
+}
+
+function s4(lt) {
+  bgMove(['s4b', 's4f'], lt, 3.2, 1.0, 1.05);
+  rise($('s4k'), lt, .1, .5, 40);
+  const bases = [930, 1090, 1230];
+  const delays = [0, .4, .8];
+  for (let i = 0; i < 3; i++) {
+    const el = $('bag' + i);
+    const d = delays[i];
+    const p = clamp((lt - d) / 2.6);
+    if (lt < d) { el.style.opacity = 0; continue; }
+    const x = lerp(-260, 1100, p);
+    const y = bases[i] + 16 * Math.sin(lt * 7 + i * 1.7);
+    el.style.opacity = 1;
+    el.style.transform = `translate(${x.toFixed(1)}px,${y.toFixed(1)}px) rotate(${(3 * Math.sin(lt * 5 + i)).toFixed(2)}deg)`;
+  }
+  rise($('s4bot'), lt, 1.0, .6, 40);
+}
+
+function s5(lt) {
+  const sc = 1 + .22 * eio(lt / 3.8);
+  $('s5f').style.transform = `scale(${sc.toFixed(4)})`;
+  rise($('s5k'), lt, .2, .5, 40);
+  rise($('s5a'), lt, .5, .5, 60);
+  rise($('s5b'), lt, .9, .5, 60);
+  rise($('s5c'), lt, 1.3, .5, 40);
+  rise($('s5d'), lt, 1.8, .5, 30);
+}
+
+function s6(lt) {
+  bgMove(['s6b', 's6f'], lt, 2.6, 1.0, 1.05);
+  rise($('s6k'), lt, .2, .5, 40);
+}
+
+function s7(lt) {
+  rise($('s7a'), lt, 0, .45, 50);
+  rise($('s7b'), lt, .2, .45, 50);
+  rise($('s7c'), lt, .4, .45, 50);
+  rise($('s7d'), lt, .55, .5, 60);
+  rise($('s7e'), lt, .9, .45, 40);
+  rise($('s7f'), lt, 1.1, .45, 30);
+  rise($('s7g'), lt, 1.3, .45, 30);
+}
+
+const SC = { s1: [0, 3.2], s2: [3.0, 6.6], s3: [6.4, 9.6], s4: [9.4, 12.6], s5: [12.4, 16.2], s6: [16.0, 18.6], s7: [18.4, 20.0] };
+
+function setTime(t) {
+  for (const k in SC) sceneFade(k, t, SC[k][0], SC[k][1]);
+  s1(t - 0); s2(t - 3.0); s3(t - 6.4); s4(t - 9.4); s5(t - 12.4); s6(t - 16.0); s7(t - 18.4);
+}
+window.setTime = setTime;
+setTime(0);
+</script>
+</body>
+</html>
