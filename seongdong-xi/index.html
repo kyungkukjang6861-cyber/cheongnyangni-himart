@@ -261,6 +261,26 @@
     color: var(--red);
   }
   .err.show { display: block; }
+  .err a { color: inherit; }
+
+  /* 개인정보 동의 */
+  .agree {
+    margin-top: 16px;
+    padding: 13px 14px;
+    border-radius: 13px;
+    background: #f7f8fa;
+    border: 1px solid var(--line);
+  }
+  .agree label {
+    display: flex;
+    align-items: flex-start;
+    gap: 9px;
+    font-size: 13px;
+    font-weight: 700;
+    cursor: pointer;
+  }
+  .agree input { flex: 0 0 auto; width: 18px; height: 18px; margin: 1px 0 0; accent-color: var(--red); }
+  .agree p.agree-detail { margin: 8px 0 0; font-size: 11.5px; line-height: 1.65; color: var(--muted); }
 
   /* CTA */
   .cta {
@@ -493,7 +513,20 @@
       <input id="fMemo" class="field" type="text" placeholder="예) 34평, 냉장고·세탁기 / 2월 초 입주" maxlength="120">
     </div>
 
-    <p class="err" id="errAll" style="margin-top:10px">입력하지 못한 항목이 있습니다. 다시 확인해 주세요.</p>
+    <div class="agree">
+      <label for="fAgree">
+        <input type="checkbox" id="fAgree">
+        <span>[필수] 상담 및 견적 안내를 위한 개인정보 수집·이용에 동의합니다.</span>
+      </label>
+      <p class="agree-detail">
+        수집 목적: 상담 및 견적 안내<br>
+        수집 항목: 성함, 휴대폰 번호, 선택한 서비스·입주 시기·궁금한 방식, 메모<br>
+        동의를 거부할 수 있으며, 거부하시면 온라인 접수가 되지 않습니다. 전화 상담은 가능합니다.
+      </p>
+      <p class="err" id="errAgree">개인정보 수집·이용에 동의해 주세요.</p>
+    </div>
+
+    <p class="err" id="errAll" role="alert" style="margin-top:10px">입력하지 못한 항목이 있습니다. 다시 확인해 주세요.</p>
 
     <button type="button" class="cta" id="submitBtn">간단 견적 신청하기</button>
     <p class="cta-note">상담 목적 외에는 사용하지 않습니다</p>
@@ -569,6 +602,8 @@
   var fName = document.getElementById("fName");
   var fPhone = document.getElementById("fPhone");
   var fMemo = document.getElementById("fMemo");
+  var fAgree = document.getElementById("fAgree");
+  var errAgree = document.getElementById("errAgree");
   var submitBtn = document.getElementById("submitBtn");
   var formCard = document.getElementById("formCard");
   var doneCard = document.getElementById("doneCard");
@@ -661,6 +696,10 @@
     return parts.join(" · ");
   }
 
+  fAgree.addEventListener("change", function () {
+    if (this.checked) errAgree.classList.remove("show");
+  });
+
   function fail(field, errId) {
     field.classList.add("is-bad");
     document.getElementById(errId).classList.add("show");
@@ -684,6 +723,11 @@
     if (!state.when) { showErr(errWhen); return; }
     if (!name) { fail(fName, "errName"); return; }
     if (digits.length < 10 || digits.length > 11) { fail(fPhone, "errPhone"); return; }
+    if (!fAgree.checked) {
+      errAgree.classList.add("show");
+      errAgree.scrollIntoView({ behavior: "smooth", block: "center" });
+      return;
+    }
 
     var category = "성동자이 간단DB";
     var memo = buildMemo();
@@ -703,6 +747,7 @@
     submitBtn.disabled = true;
     submitBtn.textContent = "접수 중...";
 
+    // no-cors 전송은 연결 실패만 알 수 있고, 서버가 접수를 거절했는지는 읽을 수 없음
     fetch(APPS_SCRIPT_URL, {
       method: "POST",
       mode: "no-cors",
@@ -713,7 +758,7 @@
     }).catch(function () {
       submitBtn.disabled = false;
       submitBtn.textContent = "간단 견적 신청하기";
-      errAll.textContent = "접수가 되지 않았습니다. 잠시 후 다시 눌러 주세요. (02-968-3200)";
+      errAll.innerHTML = '접수가 되지 않았습니다. 입력하신 내용은 그대로 있으니 아래 버튼으로 다시 시도하시거나 매장으로 전화해 주세요. <a href="tel:029683200">02-968-3200</a>';
       errAll.classList.add("show");
     });
   });
