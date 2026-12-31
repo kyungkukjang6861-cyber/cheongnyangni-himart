@@ -714,6 +714,36 @@
     font-size: 13px;
     font-weight: 700;
   }
+  .agree-detail {
+    margin: -8px 0 18px;
+    padding: 12px 14px;
+    border-radius: 12px;
+    background: #f6f7f9;
+    color: #6b7280;
+    font-size: 12.5px;
+    line-height: 1.65;
+  }
+  .fail-box {
+    display: none;
+    margin-top: 14px;
+    padding: 18px;
+    border: 1.5px solid #f3d3d0;
+    border-radius: 16px;
+    background: #fdf4f3;
+    color: #7a3b36;
+    text-align: center;
+  }
+  .fail-box.show { display: block; }
+  .fail-box h3 { margin: 0 0 6px; font-size: 17px; }
+  .fail-box p { margin: 0; font-size: 14px; }
+  .fail-actions {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 8px;
+    margin-top: 14px;
+  }
+  .fail-call { background: #7a3b36; color: #fff; }
   .submit-btn {
     width: 100%;
     padding: 15px;
@@ -1087,11 +1117,25 @@
           </div>
 
           <label class="agree-row">
-            <input type="checkbox" id="fAgree" checked required>
+            <input type="checkbox" id="fAgree" required>
             <span>[필수] 상담 및 견적 안내를 위한 개인정보 수집·이용에 동의합니다.</span>
           </label>
+          <div class="agree-detail">
+            수집 목적: 상담 및 견적 안내<br>
+            수집 항목: 성함, 휴대폰 번호, 관심 행사·케어 선택 내용, 남기실 말씀<br>
+            동의를 거부할 수 있으며, 거부하시면 온라인 접수가 되지 않습니다. 전화 상담은 가능합니다.
+          </div>
 
           <button type="submit" class="submit-btn" id="submitBtn">비대면 견적 접수하기</button>
+
+          <div class="fail-box" id="failBox" role="alert">
+            <h3>접수가 되지 않았습니다</h3>
+            <p>입력하신 내용은 그대로 있습니다. 다시 시도하시거나 매장으로 전화해 주세요.</p>
+            <div class="fail-actions">
+              <button type="submit" class="btn btn-outline" id="retryBtn">다시 시도</button>
+              <a href="tel:02-968-3200" class="btn fail-call">02-968-3200 전화</a>
+            </div>
+          </div>
         </form>
 
         <div class="done-box" id="doneBox">
@@ -1287,6 +1331,9 @@
   document.getElementById("quoteForm").addEventListener("submit", async (e) => {
     e.preventDefault();
     const btn = document.getElementById("submitBtn");
+    const failBox = document.getElementById("failBox");
+    if (btn.disabled) return;
+    failBox.classList.remove("show");
     btn.disabled = true;
     btn.textContent = "접수 중...";
 
@@ -1297,23 +1344,29 @@
       memo: document.getElementById("fMemo").value.trim()
     };
 
+    // no-cors 전송은 연결 실패만 알 수 있고, 서버가 접수를 거절했는지는 읽을 수 없음
+    let sent = false;
     try {
-      if (APPS_SCRIPT_URL) {
-        await fetch(APPS_SCRIPT_URL, {
-          method: "POST",
-          mode: "no-cors",
-          headers: { "Content-Type": "application/json" },
-          body: JSON.stringify(payload)
-        });
-      }
+      await fetch(APPS_SCRIPT_URL, {
+        method: "POST",
+        mode: "no-cors",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify(payload)
+      });
+      sent = true;
     } catch (err) {
       console.error(err);
     }
 
-    document.getElementById("quoteForm").style.display = "none";
-    document.getElementById("doneBox").style.display = "block";
     btn.disabled = false;
     btn.textContent = "비대면 견적 접수하기";
+    if (!sent) {
+      failBox.classList.add("show");
+      failBox.scrollIntoView({ behavior: "smooth", block: "center" });
+      return;
+    }
+    document.getElementById("quoteForm").style.display = "none";
+    document.getElementById("doneBox").style.display = "block";
   });
 
   renderCare();
